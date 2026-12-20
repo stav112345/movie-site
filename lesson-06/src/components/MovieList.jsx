@@ -9,7 +9,7 @@ function getCast(movieId) {
     .join(", ");
 }
 
-function MovieList({ title, movies }) {
+function MovieList({ title, movies }) {  
   return (
     <section className="movie-list">
       <h2 className="movie-list__title">{title}</h2>

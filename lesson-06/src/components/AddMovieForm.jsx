@@ -16,11 +16,12 @@ function AddMovieForm({ onAdd }) {
 
   function handleChange(e) {
     const { name, value, type, checked } = e.target;
-    setForm({ ...form, [name]: type === "check" ? checked : value });
+    setForm({ ...form, [name]: type === "checkbox" ? checked : value });
   }
 
   function handleSubmit(e) {
-    if (form.title.trim() === "") {
+  e.preventDefault()   
+ if (form.title.trim() === "") {
       setError("כתבו את שם הסרט");
       return;
     }
